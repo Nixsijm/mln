@@ -176,6 +176,8 @@ export type Vehicle = {
   /** Local asset (require) or remote URI string */
   image: number | string;
   description: string;
+  /** Full description for modal (from website fleet pages) */
+  longDescription: string;
   features: string[];
   gallery: string[];
 };
@@ -189,6 +191,7 @@ export const vehicles: Vehicle[] = [
     luggage: 6,
     image: escaladeImg,
     description: 'Cadillac Escalade ESV. Premium full-size SUV for executive travel and group rides.',
+    longDescription: 'The Cadillac Escalade is a full-size luxury SUV with stunning craftsmanship and all the safety features that should be standard. It gives up to 6 passengers and 6 pieces of luggage all the comfort for short or long trips. You will make a statement arriving at your destination in this vehicle.',
     features: ['Leather interior', 'Climate control', 'Wi-Fi', 'USB ports'],
     gallery: [
       'https://irp.cdn-website.com/0a03089e/dms3rep/multi/escalade3.jpg',
@@ -205,6 +208,7 @@ export const vehicles: Vehicle[] = [
     luggage: 3,
     image: executiveSedanImg,
     description: 'Cadillac CT5 or similar. Perfect for corporate travel and airport transfers.',
+    longDescription: 'With affordable pricing and a beautiful exterior design, our new model sedans and executive sedans deliver high-end luxury without the high-end price. The Cadillac CT5 or similar is ideal for corporate travel and airport transfers.',
     features: ['Leather interior', 'Wi-Fi', 'Bottled water', 'Phone charger'],
     gallery: [
       'https://irp.cdn-website.com/0a03089e/dms3rep/multi/ct5-2.webp',
@@ -221,6 +225,7 @@ export const vehicles: Vehicle[] = [
     luggage: 6,
     image: escaladeImg,
     description: 'Premium luxury SUV. Spacious and refined for discerning travelers.',
+    longDescription: 'Our luxury SUV fleet offers full-size comfort with stunning craftsmanship and standard safety features. Spacious and refined for discerning travelers, ideal for executive travel and group rides.',
     features: ['Premium leather', 'Climate control', 'Wi-Fi', 'Ambient lighting'],
     gallery: [
       'https://irp.cdn-website.com/0a03089e/dms3rep/multi/escalade3.jpg',
@@ -237,6 +242,7 @@ export const vehicles: Vehicle[] = [
     luggage: 3,
     image: sClassImg,
     description: 'Mercedes-Benz S-Class with Maybach package. The pinnacle of luxury ground transportation.',
+    longDescription: 'The Mercedes-Benz S-Class with Maybach package represents the pinnacle of luxury ground transportation. Executive sedan excellence for the most discerning clients.',
     features: ['Maybach interior', 'Rear recliners', 'Champagne cooler', 'Partition'],
     gallery: [
       'https://irp.cdn-website.com/0a03089e/dms3rep/multi/s-class-4.webp',
@@ -253,6 +259,7 @@ export const vehicles: Vehicle[] = [
     luggage: 6,
     image: sprinterImg,
     description: 'Mercedes-Benz Sprinter. Ideal for group travel, events, and corporate shuttles.',
+    longDescription: 'Mercedes-Benz Sprinter and the Executive Edition conversion vans provide the perfect travel environment for business and private use with an open-concept interior. A perfect vehicle for road shows, sport events, night-out groups, corporate transportation, or family reunions.',
     features: ['Conference seating', 'LED lighting', 'Luggage space', 'Premium audio'],
     gallery: [
       'https://irp.cdn-website.com/0a03089e/dms3rep/multi/sprinter-int1.webp',
@@ -269,6 +276,7 @@ export const vehicles: Vehicle[] = [
     luggage: 6,
     image: suvImg,
     description: 'Chevrolet Suburban. Standard SUV for comfortable everyday transportation.',
+    longDescription: 'The Chevrolet Suburban is our standard SUV for comfortable everyday transportation. Spacious and reliable for up to 7 passengers with room for luggage, ideal for family and group travel.',
     features: ['Leather interior', 'Climate control', 'Wi-Fi', 'USB ports'],
     gallery: [
       'https://irp.cdn-website.com/0a03089e/dms3rep/multi/suburban4.webp',
